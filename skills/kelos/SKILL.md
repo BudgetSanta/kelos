@@ -1,6 +1,11 @@
 ---
 name: kelos
-description: Use only for Kelos Kubernetes resource work: authoring/debugging Task, Workspace, AgentConfig, or TaskSpawner manifests/CRDs, examples, generated CRDs, self-development manifests, or live kelos/kubectl operations. Do not use for ordinary Kelos repo code edits, tests, reviews, build/CI, or git tasks unless they involve those resources.
+description: >-
+  Use only for Kelos Kubernetes resource work: authoring/debugging Task,
+  Workspace, AgentConfig, or TaskSpawner manifests/CRDs, examples, generated
+  CRDs, self-development manifests, or live kelos/kubectl operations. Do not use
+  for ordinary Kelos repo code edits, tests, reviews, build/CI, or git tasks
+  unless they involve those resources.
 compatibility: Requires kubectl and cluster access only for live operations
 ---
 
