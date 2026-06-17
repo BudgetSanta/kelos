@@ -37,11 +37,12 @@ kubectl get tasks -w
 ## Customizing
 
 The skill content in `agentconfig.yaml` is a condensed version. For the full
-skill with complete reference YAML patterns, see `skills/kelos/SKILL.md` and
-`skills/kelos/references/` in the repository root.
+packaged skill with complete reference YAML patterns, see `skills/kelos/` in
+the repository root.
 
-To use the full skill content, replace the inline `content` with the contents
-of `skills/kelos/SKILL.md`, or use the CLI:
+To use the compact repository skill content without bundled references, replace
+the inline `content` with the contents of `skills/kelos/SKILL.md`, or use the
+CLI:
 
 ```bash
 kelos create agentconfig kelos-skill-agent \
